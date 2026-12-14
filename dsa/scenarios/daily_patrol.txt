@@ -1,0 +1,53 @@
+# title: Daily patrol — prowler at night, routine day, repeat truck
+# description: 24 h of a dock-based drone watching a warehouse property: a night-time prowler, staff and deliveries, a truck that enters twice, an unattended package, a casualty, and a low-battery event.
+Time 00:00, location: main gate, altitude: 30, battery: 92, wind: 3
+Frame 1 @00:01: Person in dark hoodie loitering near the main gate
+Frame 2 @00:03: Person in dark hoodie standing at main gate
+Time 00:05, location: perimeter fence, altitude: 28, battery: 90, wind: 4
+Frame 3 @00:06: Person in dark hoodie walking along perimeter fence
+Time 00:09, location: back door, altitude: 25, battery: 88, wind: 4
+Frame 4 @00:10: Person in dark hoodie at back door, looking around
+Frame 5 @00:12: Person in dark hoodie at back door carrying a crowbar
+Time 00:14, location: main gate, altitude: 30, battery: 86, wind: 3
+Frame 6 @00:15: Person in dark hoodie leaving via main gate
+Frame 7 @00:30: Empty yard, no activity
+Time 00:40, location: drone dock, altitude: 0, battery: 84, wind: 2, status: charging
+Time 03:00, location: parking lot, altitude: 35, battery: 100, wind: 2
+Frame 8 @03:02: Stray dog near parking lot
+Time 05:30, location: main gate, altitude: 30, battery: 96, wind: 2
+Frame 9 @05:32: Security guard in uniform walking at main gate
+Frame 10 @07:00: White Toyota Hilux entering main gate
+Frame 11 @07:10: White Toyota Hilux parked at parking lot
+Time 08:25, location: main gate, altitude: 30, battery: 88, wind: 3
+Frame 12 @08:30: Blue Ford F150 entering main gate, plate MH12AB4521
+Time 08:40, location: loading dock, altitude: 28, battery: 85, wind: 3
+Frame 13 @08:45: Blue Ford F150 parked at loading dock; Worker in hi-vis vest unloading boxes
+Frame 14 @09:30: Blue Ford F150 leaving via main gate
+Time 10:55, location: main gate, altitude: 30, battery: 76, wind: 3
+Frame 15 @11:15: Delivery courier at main gate
+Frame 16 @11:20: Unattended package near main gate
+Frame 17 @11:30: Unattended package near main gate
+Frame 18 @11:45: Unattended package near main gate
+Frame 19 @11:55: Blue Ford F150 entering main gate
+Frame 20 @12:00: Blue Ford F150 parked at garage
+Time 13:00, location: main gate, altitude: 30, battery: 72, wind: 4
+Frame 21 @13:00: Main gate left open, no vehicle present
+Time 14:00, location: parking lot, altitude: 30, battery: 66, wind: 11
+Time 14:05, location: garage, altitude: 135, battery: 64, wind: 9
+Frame 22 @14:10: Two people walking at parking lot
+Time 15:05, location: loading dock, altitude: 25, battery: 58, wind: 5
+Frame 23 @15:10: Worker lying on the ground near loading dock, not moving
+Frame 24 @15:14: Worker walking at loading dock
+Time 16:30, location: loading dock, altitude: 25, battery: 28, wind: 4
+Time 17:00, location: main gate, altitude: 30, battery: 18, wind: 3, status: returning
+Time 17:10, location: drone dock, altitude: 0, battery: 15, wind: 2, status: charging
+Time 20:00, location: parking lot, altitude: 35, battery: 100, wind: 3
+Frame 25 @20:05: Two people walking at parking lot
+Time 22:25, location: main gate, altitude: 30, battery: 95, wind: 3
+Frame 26 @22:30: White van entering main gate, plate KA05MN7788
+Time 22:38, location: loading dock, altitude: 28, battery: 92, wind: 3
+Frame 27 @22:40: White van parked at loading dock
+Frame 28 @22:45: Two people unloading boxes at loading dock
+Frame 29 @23:10: Two people unloading boxes at loading dock
+Time 23:35, location: main gate, altitude: 30, battery: 86, wind: 3
+Frame 30 @23:40: White van leaving via main gate

@@ -1,0 +1,6 @@
+streamlit>=1.50
+pandas>=2.0
+altair>=5.0
+pytest>=8.0
+# optional: fluent answers / real-frame captioning (set ANTHROPIC_API_KEY)
+anthropic>=0.40

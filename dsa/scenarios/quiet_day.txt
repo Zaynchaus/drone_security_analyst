@@ -1,0 +1,17 @@
+# title: Quiet day — routine activity, no false alarms
+# description: Staff, a known vehicle, a courier, a dog and a single truck visit. The correct output is no alerts at all.
+Time 06:00, location: main gate, altitude: 30, battery: 100, wind: 2
+Frame 1 @06:05: Security guard in uniform walking at main gate
+Frame 2 @07:30: White Toyota Hilux entering main gate
+Time 09:00, location: main gate, altitude: 30, battery: 90, wind: 3
+Frame 3 @09:00: Delivery courier at main gate
+Frame 4 @09:05: Delivery courier leaving via main gate
+Time 10:00, location: loading dock, altitude: 28, battery: 84, wind: 3
+Frame 5 @10:00: Worker in hi-vis vest walking at loading dock
+Frame 6 @12:00: Stray dog near parking lot
+Time 13:30, location: main gate, altitude: 30, battery: 70, wind: 4
+Frame 7 @13:30: Blue Ford F150 entering main gate
+Frame 8 @15:00: Blue Ford F150 leaving via main gate
+Time 18:00, location: parking lot, altitude: 30, battery: 60, wind: 3
+Frame 9 @18:00: Security guard in uniform walking at parking lot
+Frame 10 @19:00: Empty yard, no activity

@@ -1,0 +1,21 @@
+# title: Emergency — fire, casualty and coordinated break-in
+# description: Evening into night (crosses midnight): a garage fire, a person down, three intruders cutting through the perimeter, GPS and link failures, and a getaway.
+Time 21:50, location: drone dock, altitude: 0, battery: 100, wind: 4, status: charging
+Time 21:55, location: parking lot, altitude: 35, battery: 97, wind: 6
+Frame 1 @21:56: Security guard in uniform walking at parking lot
+Time 22:15, location: garage, altitude: 30, battery: 90, wind: 7
+Frame 2 @22:16: Smoke rising from garage roof
+Frame 3 @22:18: Flames visible inside garage; Security guard in uniform running towards garage
+Time 22:20, location: garage, altitude: 40, battery: 82, wind: 12
+Frame 4 @22:21: Fire spreading at garage; Person lying on the ground near garage, not moving
+Time 22:30, location: main gate, altitude: 30, battery: 74, wind: 8
+Frame 5 @22:32: Black SUV entering main gate
+Time 22:38, location: perimeter fence, altitude: 28, battery: 66, wind: 6
+Frame 6 @22:40: Three people in dark clothing climbing perimeter fence
+Frame 7 @22:42: Three people in dark clothing at loading dock carrying bolt cutters
+Time 22:50, location: loading dock, altitude: 30, battery: 52, wind: 5, status: gps_lost
+Frame 8 @22:52: Three people in dark clothing at loading dock carrying bolt cutters
+Time 23:10, location: loading dock, altitude: 30, battery: 28, wind: 5, status: link_lost
+Frame 9 @23:12: Gate forced open at main gate
+Time 00:05, location: main gate, altitude: 30, battery: 17, wind: 4, status: returning
+Frame 10 @00:06: Black SUV leaving via main gate; Fire at garage
